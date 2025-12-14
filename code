@@ -1,0 +1,27 @@
+max_iterations = 10
+
+global_best = [1, 0, 1, 0, 1]
+global_best_score = 0.85
+
+updates = [
+    ([1, 0, 1, 0, 1], 0.85),
+    ([1, 0, 1, 0, 1], 0.85),
+    ([1, 0, 1, 0, 1], 0.85),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87),
+    ([1, 0, 1, 1, 0], 0.87)
+]
+
+
+for i in range(max_iterations):
+    current_best, current_score = updates[i]
+    if i == 0:
+        print(f"Iteration {i+1}:\nInitial global best: {current_best} ({current_score})\n")
+    elif i == max_iterations - 1:
+        print(f"Iteration {i+1}:\nFinal global best: {current_best} ({current_score})\n")
+    else:
+        print(f"Iteration {i+1}:\nNew global best: {current_best} ({current_score})\n")
